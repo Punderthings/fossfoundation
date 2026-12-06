@@ -22,7 +22,183 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/1060?v=4",
       "profile": "https://nesbitt.io",
       "contributions": [
+        "code",
+        "data",
+        "infra"
+      ]
+    },
+    {
+      "login": "Ainali",
+      "name": "Ainali",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5566159?v=4",
+      "profile": "https://github.com/Ainali",
+      "contributions": [
+        "data"
+      ]
+    },
+    {
+      "login": "mckinneybock",
+      "name": "Katy McKinney-Bock",
+      "avatar_url": "https://avatars.githubusercontent.com/u/37488734?v=4",
+      "profile": "https://github.com/mckinneybock",
+      "contributions": [
+        "data"
+      ]
+    },
+    {
+      "login": "ticheler",
+      "name": "Jeroen Ticheler",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1843490?v=4",
+      "profile": "https://github.com/ticheler",
+      "contributions": [
+        "data"
+      ]
+    },
+    {
+      "login": "bennyvasquez",
+      "name": "benny Vasquez",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13630986?v=4",
+      "profile": "https://github.com/bennyvasquez",
+      "contributions": [
+        "data",
+        "doc"
+      ]
+    },
+    {
+      "login": "Masson-Apereo",
+      "name": "Patrick Masson",
+      "avatar_url": "https://avatars.githubusercontent.com/u/86261745?v=4",
+      "profile": "https://github.com/Masson-Apereo",
+      "contributions": [
+        "data"
+      ]
+    },
+    {
+      "login": "jbonofre",
+      "name": "JB Onofré",
+      "avatar_url": "https://avatars.githubusercontent.com/u/158903?v=4",
+      "profile": "https://github.com/jbonofre",
+      "contributions": [
+        "data"
+      ]
+    },
+    {
+      "login": "autarch",
+      "name": "Dave Rolsky",
+      "avatar_url": "https://avatars.githubusercontent.com/u/50729?v=4",
+      "profile": "https://github.com/autarch",
+      "contributions": [
+        "data"
+      ]
+    },
+    {
+      "login": "danielcompton",
+      "name": "Daniel Compton",
+      "avatar_url": "https://avatars.githubusercontent.com/u/811954?v=4",
+      "profile": "https://github.com/danielcompton",
+      "contributions": [
+        "data"
+      ]
+    },
+    {
+      "login": "balloob",
+      "name": "Paulus Schoutsen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1444314?v=4",
+      "profile": "https://github.com/balloob",
+      "contributions": [
+        "data"
+      ]
+    },
+    {
+      "login": "SableRaf",
+      "name": "Raphaël de Courville",
+      "avatar_url": "https://avatars.githubusercontent.com/u/290261?v=4",
+      "profile": "https://github.com/SableRaf",
+      "contributions": [
+        "data"
+      ]
+    },
+    {
+      "login": "danielskatz",
+      "name": "Daniel S. Katz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2913845?v=4",
+      "profile": "https://github.com/danielskatz",
+      "contributions": [
+        "data"
+      ]
+    },
+    {
+      "login": "fsiddi",
+      "name": "Francesco Siddi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/451841?v=4",
+      "profile": "https://github.com/fsiddi",
+      "contributions": [
+        "data"
+      ]
+    },
+    {
+      "login": "hanthor",
+      "name": "James Reilly",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5840441?v=4",
+      "profile": "https://github.com/hanthor",
+      "contributions": [
+        "data"
+      ]
+    },
+    {
+      "login": "chrisdutz",
+      "name": "Christofer Dutz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/651105?v=4",
+      "profile": "https://github.com/chrisdutz",
+      "contributions": [
+        "infra"
+      ]
+    },
+    {
+      "login": "assignUser",
+      "name": "Jacob Wujciak-Jens",
+      "avatar_url": "https://avatars.githubusercontent.com/u/16141871?v=4",
+      "profile": "https://github.com/assignUser",
+      "contributions": [
+        "infra"
+      ]
+    },
+    {
+      "login": "stevepiercy",
+      "name": "Steve Piercy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/102112?v=4",
+      "profile": "https://github.com/stevepiercy",
+      "contributions": [
+        "data"
+      ]
+    },
+    {
+      "login": "vladh",
+      "name": "Vlad-Stefan Harbuz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/291640?v=4",
+      "profile": "https://github.com/vladh",
+      "contributions": [
+        "data",
+        "doc",
         "code"
+      ]
+    },
+    {
+      "login": "wetneb",
+      "name": "Antonin Delpeuch",
+      "avatar_url": "https://avatars.githubusercontent.com/u/309908?v=4",
+      "profile": "https://github.com/wetneb",
+      "contributions": [
+        "data"
+      ]
+    },
+    {
+      "login": "polaz",
+      "name": "Dmitry Prudnikov",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4152123?v=4",
+      "profile": "https://github.com/polaz",
+      "contributions": [
+        "data"
       ]
     }
   ],
