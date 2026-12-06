@@ -18,7 +18,7 @@ nav_order: 99
 
 ## Impress / License
 
-Original content &copy; 2023 Shane Curcuru, as an individual.  Licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0.html).  Various contributions also accepted under Apache-2.0 or similar permissive licenses.
+Original content &copy; 2023-2026 Shane Curcuru, as an individual.  Licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0.html).  Various contributions for documentation and code also accepted under Apache-2.0 or similar permissive licenses.  Datasets may use different licenses including CC0-1.0, for more licenses see [REUSE.toml](https://github.com/Punderthings/fossfoundation/blob/main/REUSE.toml).
 
 ## Contributors
 
@@ -54,7 +54,7 @@ Original site data by Shane and various open source volunteers.  [More maintaine
 
 ## Trademarks
 
-Names, logos, and various other indicia of various open source projects are their trademarks.
+Names, logos, and various other indicia of the many open source projects and foundations are their trademarks, and always used with respect.
 
 ## Privacy
 
